@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /pages/contact-handler.php
+Disallow: /includes/
+
+Sitemap: https://oticaoriente.com.br/sitemap.xml
